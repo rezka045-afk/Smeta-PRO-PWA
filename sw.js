@@ -1,6 +1,6 @@
 'use strict';
 const prefix='smeta-pro-pwa-'+self.registration.scope+'-';
-const cacheName=prefix+'0.2.3-v1';
+const cacheName=prefix+'0.3.0-v1';
 const base=self.registration.scope;
 const appFiles=['index.html','manifest.webmanifest','icon-192.png','icon-512.png','icon-180.png'];
 const appUrls=appFiles.map(name=>new URL(name,base).href);
