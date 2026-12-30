@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-vTrB9tYu3MaQgIDMnd65KcenC7n3nKqJdtJCWNXwYBs='; worker-src 'self'; manifest-src 'self'; style-src 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'"><meta name="theme-color" content="#171c26"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./icon-180.png"><link rel="icon" type="image/png" href="./icon-192.png"><title>Смета PRO</title>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-GevFxw1ViTA+pT7ZxuPQ5VOoRLO4k/lK9gOEI/UqkWY='; worker-src 'self'; manifest-src 'self'; style-src 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'"><meta name="theme-color" content="#171c26"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./icon-180.png"><link rel="icon" type="image/png" href="./icon-192.png"><title>Смета PRO</title>
 <style>
 :root{--accent:#2563eb;--accentText:#fff;--bg:#f4f6f9;--ink:#17202e;--muted:#667383;--line:#dfe4ec;--soft:#eef3f8;--safe-bottom:env(safe-area-inset-bottom,0px);font:15px/1.45 Arial,sans-serif;color:var(--ink);background:var(--bg)}*{box-sizing:border-box}body{margin:0}button,input,textarea,select{font:inherit}button{cursor:pointer;border:0;border-radius:12px;padding:12px 14px;font-weight:700;min-height:44px;background:white;color:var(--ink);border:1px solid var(--line);touch-action:manipulation}button:active{transform:translateY(1px)}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:2px}button.primary{background:var(--accent);color:var(--accentText);border-color:transparent}button.danger{color:#bd2525;background:#fff2f2;border-color:#f6d4d4}button.small{font-size:13px;padding:9px 12px;min-height:40px}button:disabled{opacity:.42;cursor:default}input,select,textarea{width:100%;border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:11px;padding:11px;min-height:44px;min-width:0}textarea{resize:vertical;min-height:75px}label{display:block;color:var(--muted);font-size:12px;font-weight:600;margin-bottom:5px}.muted{color:var(--muted);font-size:13px}.top{background:#171c26;color:#fff;padding:14px 18px;position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{display:flex;gap:10px;align-items:center;min-width:0}.mark{width:40px;height:40px;border-radius:12px;background:var(--accent);color:var(--accentText);font-weight:800;display:grid;place-items:center;flex:none;overflow:hidden;font-size:16px}.mark img{width:100%;height:100%;object-fit:contain;background:white}.brandName{font-weight:800;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:65vw}.top .muted{color:#aab7ca;font-size:11px}.version{font-size:11px;color:#c5cfdf;white-space:nowrap}main{max-width:680px;margin:auto;padding:17px 15px 115px}.sectionHead{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px}h1{font-size:25px;line-height:1.15;margin:0}h2{font-size:17px;margin:0 0 12px}h3{font-size:15px;margin:0 0 5px}p{margin:8px 0}.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:15px;margin-bottom:12px;box-shadow:0 2px 6px #16233406}.hero{background:#171c26;border:none;color:white;padding:19px;border-radius:19px;margin-bottom:12px}.hero .muted{color:#b6c4d6}.money{font-size:32px;font-weight:800;letter-spacing:-1.1px;line-height:1.2;margin:5px 0 12px;overflow-wrap:anywhere}.heroGrid{display:grid;grid-template-columns:1fr 1fr;gap:14px;border-top:1px solid #364153;padding-top:12px}.heroGrid strong{display:block;font-size:17px;overflow-wrap:anywhere}.actions{display:flex;gap:8px;flex-wrap:wrap}.actions>*{flex:1}.grid{display:grid;grid-template-columns:1fr 1fr;gap:11px}.span{grid-column:1/-1}.field{min-width:0}.status{font-size:12px;color:#197140;text-align:right;margin:0 0 10px}.status.error{color:#b32222;font-weight:700}.search{display:flex;gap:8px;margin:10px 0}.search input{flex:1}.search select{width:128px}.item{border:1px solid var(--line);border-radius:13px;padding:13px;background:white;margin:8px 0}.itemTop{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}.itemTitle{font-weight:700;overflow-wrap:anywhere}.itemSum{font-weight:800;white-space:nowrap;color:#17202e}.meta{font-size:12px;color:var(--muted);margin:4px 0 10px;overflow-wrap:anywhere}.itemActions{display:flex;gap:6px;flex-wrap:wrap}.itemActions button{font-size:12px;min-height:36px;padding:6px 9px}.roomLine,.sumLine{display:flex;justify-content:space-between;gap:15px;padding:8px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}.sumLine:last-child,.roomLine:last-child{border:0}.roomLine strong,.sumLine strong{white-space:nowrap}.empty{text-align:center;padding:24px 12px;color:var(--muted)}nav{position:fixed;bottom:0;left:0;right:0;z-index:8;background:#fff;border-top:1px solid var(--line);display:flex;justify-content:center;padding:6px 3px calc(7px + var(--safe-bottom));box-shadow:0 -4px 16px #13243b0b}nav button{min-width:0;flex:1;max-width:130px;border:0;border-radius:10px;font-size:11px;display:grid;gap:2px;justify-items:center;padding:5px 2px;color:var(--muted);font-weight:600}nav button[aria-current=page]{color:var(--accent);background:#eef1f7;font-weight:800}nav svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.subactions{margin-top:10px}.groupHeading{margin:17px 0 5px;font-size:14px;color:#425169}.palette{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}.swatch{min-height:40px;padding:0;border:3px solid white;box-shadow:0 0 0 1px var(--line)}.swatch[aria-pressed=true]{box-shadow:0 0 0 2px #1f2937}.logo{max-width:95px;max-height:70px;object-fit:contain}.banner{background:#fff4db;color:#76551c;border:1px solid #f1d79d;padding:10px 12px;border-radius:12px;font-size:12px;margin-bottom:12px}.errorBanner{background:#fff1f1;color:#9e2525;border-color:#efb8b8}.printOnly{display:none}dialog{border:0;border-radius:20px;padding:19px;width:min(96vw,500px);max-height:90dvh;overflow:auto;box-shadow:0 14px 60px #0004;color:var(--ink)}dialog::backdrop{background:#10182788}dialog .sectionHead{margin-bottom:15px}dialog .actions{margin-top:15px}.close{padding:9px 12px}details summary{font-weight:700;cursor:pointer}details[open] summary{margin-bottom:12px}.breakdown{margin-top:10px}.preview{max-width:720px;margin:auto;background:#fff;padding:16px;color:#17202e}.preview h1{font-size:22px}.preview table{width:100%;border-collapse:collapse;font-size:11px;table-layout:fixed;margin:14px 0}.preview th,.preview td{border-bottom:1px solid #ddd;padding:7px 4px;vertical-align:top;overflow-wrap:anywhere;text-align:left}.preview th{background:#e8eef8}.preview td:last-child,.preview th:last-child{text-align:right}.preview thead{display:table-header-group}.preview tr{break-inside:avoid}.preview .printHeader{border-bottom:3px solid var(--accent);padding-bottom:10px;display:flex;align-items:center;gap:12px}.preview .printMeta{font-size:12px;margin:12px 0;white-space:pre-wrap}.preview .printTotals{max-width:360px;margin-left:auto;break-inside:avoid}.preview .printTotal{font-weight:800;background:#e8eef8;padding:9px}.preview .printNote{font-size:11px;color:#555;margin-top:18px}.printControls{position:sticky;top:64px;background:#fff;padding:10px;z-index:4;display:flex;gap:7px}.printControls button{flex:1}[hidden]{display:none!important}body.previewMode main,body.previewMode nav{display:none}body.previewMode #previewScreen{display:block}@media(max-width:360px){.grid{gap:7px}main{padding:12px 10px 100px}.palette{grid-template-columns:repeat(4,1fr)}.money{font-size:28px}.heroGrid strong{font-size:15px}}@page{size:A4;margin:13mm}@media print{body{background:white!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}body>header,body>main,body>nav,body>dialog,.printControls{display:none!important}#previewScreen{display:block!important}.preview{padding:0!important;max-width:none!important}.preview h1{font-size:18pt}.preview table{font-size:9pt}.preview .printMeta{font-size:10pt}.preview .printHeader{break-inside:avoid}}
 
@@ -83,7 +83,7 @@
 .ws-shortcuts{margin:0 0 12px}.ws-object{margin-top:12px;padding:12px;border:1px solid var(--line);border-radius:11px;background:var(--soft);overflow-wrap:anywhere}.ws-object .itemActions{margin-top:8px}.ws-note{white-space:pre-wrap;overflow-wrap:anywhere}.ws-shortcuts button{min-width:0}#customers .sectionHead input{flex:1;min-width:0}#customerCount{white-space:nowrap}#templates h1,#customers h1{font-size:23px}#templates .itemTitle{overflow-wrap:anywhere}
 .calc-transfer{display:flex;gap:8px;align-items:center;margin-top:8px}.calc-transfer select{flex:1;min-width:0}.calc-transfer button{flex:none}.calc-input #calcError{margin-top:12px}.calc-metrics strong{text-align:right;white-space:normal}.calc-input select{margin-bottom:6px}#calculators .grid{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:350px){#calculators .grid{grid-template-columns:1fr}}@media screen and (min-width:1100px) and (hover:hover) and (pointer:fine){.calc-workspace{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:start}.calc-input{position:sticky;top:85px}}
 </style></head>
-<body><header class="top"><div class="brand"><div class="mark" id="headerMark">СП</div><div><div class="brandName" id="headerBrand">Смета PRO</div><div class="muted"><span class="mobileLabel">Смета PRO · мобильная версия</span><span class="desktopLabel">Смета PRO · рабочее пространство</span></div></div></div><div class="version">0.4.0</div></header>
+<body><header class="top"><div class="brand"><div class="mark" id="headerMark">СП</div><div><div class="brandName" id="headerBrand">Смета PRO</div><div class="muted"><span class="mobileLabel">Смета PRO · мобильная версия</span><span class="desktopLabel">Смета PRO · рабочее пространство</span></div></div></div><div class="version">0.4.1</div></header>
 <main id="main"><div id="storageWarning" class="banner errorBanner" hidden></div><div id="previewWarning" class="banner" hidden>Не удалось подготовить автономный режим. Оставайтесь в сети и скачайте резервную копию.</div>
 <section id="estimate" class="screen"><div class="sectionHead"><h1>Смета</h1><button id="newEstimate" class="small">＋ Новая</button></div><div id="status" class="status" role="status" aria-live="polite"></div><div class="estimateWorkspace"><div class="estimateMain"><div class="actions subactions estimateActions" style="margin-bottom:12px"><button id="saveProject" class="primary">Сохранить смету</button><button id="openPreview">PDF / печать</button></div>
 <div class="card estimateObject"><h2>Объект и заказчик</h2><div class="actions ws-shortcuts"><button id="openCustomers" class="small">Из базы заказчиков</button></div><div class="grid" id="fieldGrid"></div><details style="margin-top:12px"><summary>Дополнительные реквизиты</summary><div class="grid" id="extraFields"></div></details><div class="actions subactions"><button id="autoNumber" class="small">№ Авто</button><button id="exportProject" class="small">Скачать проект</button></div></div>
@@ -101,7 +101,7 @@
 <div id="calcResults" aria-live="polite"></div></div></section>
 <section id="catalog" class="screen" hidden><div class="sectionHead"><h1>Прайс-лист</h1><button class="small" id="addService">＋ Услуга</button></div><div class="card"><label for="catalogMode">Источник каталога</label><select id="catalogMode"><option value="ready">Готовый каталог · 77 услуг</option><option value="custom">Мой каталог</option></select><div class="search"><input id="catalogSearch" type="search" placeholder="Поиск услуги"></div><div id="catalogList"></div></div></section>
 <section id="company" class="screen" hidden><h1 style="margin-bottom:13px">Компания</h1><div class="card"><div class="field"><label for="brandName">Название компании</label><input id="brandName" maxlength="60" placeholder="РемонтПро"></div><div class="field" style="margin-top:11px"><label for="brandMark">Короткий знак</label><input id="brandMark" maxlength="5" placeholder="РП"></div><h2 style="margin-top:16px">Фирменный цвет</h2><div class="palette" id="palette"></div><div class="actions subactions"><button id="chooseLogo">Загрузить логотип</button><button id="removeLogo">Убрать</button></div><img class="logo" id="logoPreview" hidden alt="Логотип"><input type="file" id="logoFile" accept="image/png,image/jpeg,image/webp" hidden></div></section>
-<section id="more" class="screen" hidden><h1 style="margin-bottom:13px">Данные и настройки</h1><div class="card"><h2>Инструменты</h2><button id="moreCalculators" style="width:100%">Строительные калькуляторы</button></div><div class="card"><h2>Автономная работа</h2><p id="offlineStatus" class="muted" role="status">Подготовка приложения…</p><p class="muted">На iPhone и iPad: Safari → Поделиться → На экран «Домой». На Mac: Safari → Файл → Добавить в Dock. После установки откройте приложение через его иконку.</p></div><div class="card"><h2>Резервные копии</h2><div class="actions"><button id="backupExport" class="primary">Скачать резервную копию</button><button id="backupImport">Восстановить</button></div><p class="muted">Сметы совместимы со Смета PRO 1.0.0 для Windows. Шаблоны и база заказчиков доступны в PWA 0.4.0 и сохраняются в её резервной копии. Windows эти справочники не переносит. Восстановление заменяет данные приложения. Сохраняйте копии в «Файлы»: данные хранятся на устройстве (IndexedDB) и могут быть очищены системой.</p></div><div class="card"><h2>Обмен файлами</h2><div class="actions"><button id="importProject">Открыть проект</button><button id="exportCsv">Экспорт CSV</button></div><p class="muted">Перенос смет между телефоном и компьютером вручную. Облачной синхронизации пока нет.</p></div><div class="card"><h2>Смета PRO PWA 0.4.0</h2><p class="muted">Работает локально. Цены являются исходными значениями, проверьте их перед передачей сметы.</p></div></section></main>
+<section id="more" class="screen" hidden><h1 style="margin-bottom:13px">Данные и настройки</h1><div class="card"><h2>Инструменты</h2><button id="moreCalculators" style="width:100%">Строительные калькуляторы</button></div><div class="card"><h2>Автономная работа</h2><p id="offlineStatus" class="muted" role="status">Подготовка приложения…</p><p class="muted">На iPhone и iPad: Safari → Поделиться → На экран «Домой». На Mac: Safari → Файл → Добавить в Dock. После установки откройте приложение через его иконку.</p></div><div class="card"><h2>Резервные копии</h2><div class="actions"><button id="backupExport" class="primary">Скачать резервную копию</button><button id="backupImport">Восстановить</button></div><p class="muted">Сметы совместимы со Смета PRO 1.0.0 для Windows. Шаблоны и база заказчиков доступны в PWA 0.4.1 и сохраняются в её резервной копии. Windows эти справочники не переносит. Восстановление заменяет данные приложения. Сохраняйте копии в «Файлы»: данные хранятся на устройстве (IndexedDB) и могут быть очищены системой.</p></div><div class="card"><h2>Обмен файлами</h2><div class="actions"><button id="importProject">Открыть проект</button><button id="exportCsv">Экспорт CSV</button></div><p class="muted">Перенос смет между телефоном и компьютером вручную. Облачной синхронизации пока нет.</p></div><div class="card"><h2>Смета PRO PWA 0.4.1</h2><p class="muted">Работает локально. Цены являются исходными значениями, проверьте их перед передачей сметы.</p></div></section></main>
 <nav id="nav" aria-label="Разделы"><button data-screen="estimate" aria-current="page"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h3M15 15h1"/></svg>Смета</button><button data-screen="projects"><svg viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v10H3z"/></svg><span class="mobileLabel">Проекты</span><span class="desktopLabel">Мои проекты</span></button><button data-screen="catalog"><svg viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16M8 3v4M16 10v4M8 17v4"/></svg><span class="mobileLabel">Прайс</span><span class="desktopLabel">Прайс-лист</span></button><button data-screen="company"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 7h1m4 0h1m-6 4h1m4 0h1m-6 4h1m4 0h1M10 21v-3h4v3"/></svg>Компания</button><button data-screen="more"><svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="19" cy="12" r="1.5"/></svg><span class="mobileLabel">Ещё</span><span class="desktopLabel">Данные и настройки</span></button></nav>
 <dialog id="rowDialog"><form id="rowForm"><div class="sectionHead"><h2 id="rowDialogTitle" style="margin:0">Добавить позицию</h2><button class="close" type="button" id="rowCancel">×</button></div><div class="grid" id="rowFields"></div><div class="actions"><button type="button" id="rowDelete" class="danger" hidden>Удалить</button><button class="primary" type="submit">Готово</button></div></form></dialog>
 <dialog id="serviceDialog"><form id="serviceForm"><div class="sectionHead"><h2 id="serviceTitle" style="margin:0">Услуга</h2><button class="close" type="button" id="serviceCancel">×</button></div><div class="grid" id="serviceFields"></div><div class="actions"><button type="button" id="serviceDelete" class="danger" hidden>Удалить</button><button class="primary" type="submit">Сохранить</button></div></form></dialog>
@@ -114,10 +114,180 @@
 <script>
 const DEFAULT_CATALOG=[{"category": "Электромонтаж", "items": [{"name": "Аварийный выезд электрика", "unit": "усл.", "price": 10000, "display": "10 000 ₽"}, {"name": "Монтаж электрического тёплого пола", "unit": "м²", "price": 600, "display": "от 600 ₽"}, {"name": "Монтаж электропроводки", "unit": "пог. м", "price": 1000, "display": "1 000 – 3 000 ₽"}, {"name": "Монтаж электрощитов и автоматов", "unit": "шт.", "price": 30000, "display": "30 000 – 50 000 ₽"}, {"name": "Прокладка интернет-кабеля", "unit": "пог. м", "price": 100, "display": "100 – 300 ₽"}, {"name": "Черновая электрика", "unit": "м²", "price": 1000, "display": "1 000 – 3 000 ₽"}, {"name": "Установка розетки", "unit": "шт.", "price": 350, "display": "350 – 500 ₽"}, {"name": "Установка подрозетника", "unit": "шт.", "price": 200, "display": "200 – 800 ₽"}, {"name": "Установка выключателя", "unit": "шт.", "price": 300, "display": "300 – 600 ₽"}, {"name": "Установка внутреннего выключателя", "unit": "шт.", "price": 500, "display": "500 – 1 500 ₽"}, {"name": "Установка наружного выключателя", "unit": "шт.", "price": 350, "display": "350 – 1 000 ₽"}, {"name": "Установка домофона", "unit": "шт.", "price": null, "display": "по запросу"}, {"name": "Ремонт домофона", "unit": "шт.", "price": null, "display": "по запросу"}]}, {"category": "Освещение", "items": [{"name": "Монтаж осветительных приборов", "unit": "шт.", "price": 350, "display": "350 – 700 ₽"}, {"name": "Замена лампы", "unit": "шт.", "price": 500, "display": "500 ₽"}, {"name": "Замена светильников", "unit": "шт.", "price": 350, "display": "350 – 500 ₽"}, {"name": "Монтаж линейных светильников", "unit": "шт.", "price": 500, "display": "500 – 1 300 ₽"}, {"name": "Монтаж подсветки лестниц", "unit": "усл.", "price": 5000, "display": "от 5 000 ₽"}, {"name": "Монтаж светодиодной ленты", "unit": "пог. м", "price": 400, "display": "400 – 600 ₽"}, {"name": "Монтаж светодиодных панелей", "unit": "шт.", "price": 500, "display": "от 500 ₽"}, {"name": "Монтаж светодиодных профилей", "unit": "пог. м", "price": 250, "display": "250 – 350 ₽"}, {"name": "Монтаж трековых светильников", "unit": "шт.", "price": 500, "display": "500 – 1 200 ₽"}, {"name": "Подключение зеркал с подсветкой", "unit": "усл.", "price": 2000, "display": "2 000 – 6 000 ₽"}, {"name": "Установка бра", "unit": "шт.", "price": 500, "display": "500 – 2 500 ₽"}, {"name": "Установка датчиков движения на свет", "unit": "шт.", "price": 500, "display": "500 – 1 500 ₽"}, {"name": "Установка крюка под люстру", "unit": "шт.", "price": 350, "display": "350 – 1 500 ₽"}, {"name": "Установка люстры", "unit": "шт.", "price": 1000, "display": "1 000 – 3 000 ₽"}, {"name": "Установка патронов", "unit": "шт.", "price": 300, "display": "300 ₽"}, {"name": "Установка потолочного светильника", "unit": "шт.", "price": 500, "display": "500 – 700 ₽"}, {"name": "Установка спотов", "unit": "шт.", "price": 1500, "display": "1 500 ₽"}, {"name": "Установка точечных светильников", "unit": "шт.", "price": 300, "display": "300 – 500 ₽"}, {"name": "Наружное освещение", "unit": "усл.", "price": 1500, "display": "1 500 – 5 000 ₽"}]}, {"category": "Плиточные работы", "items": [{"name": "Укладка плитки (пол)", "unit": "м²", "price": 2500, "display": "2 500 – 5 500 ₽"}, {"name": "Плиточники", "unit": "м²", "price": 3500, "display": "3 500 – 5 500 ₽"}, {"name": "Кладка фартука", "unit": "м²", "price": 3500, "display": "3 500 – 5 500 ₽"}, {"name": "Облицовка инсталляции плиткой", "unit": "м²", "price": 3500, "display": "от 3 500 ₽"}, {"name": "Облицовка колонн плиткой", "unit": "м²", "price": 4500, "display": "4 500 ₽"}, {"name": "Облицовка коробов плиткой", "unit": "пог. м", "price": 3500, "display": "от 3 500 ₽"}, {"name": "Облицовка откосов плиткой", "unit": "пог. м", "price": 1500, "display": "от 1 500 ₽"}, {"name": "Обработка межплиточных швов", "unit": "м²", "price": 500, "display": "500 – 1 200 ₽"}, {"name": "Подготовка поверхности для укладки плитки", "unit": "м²", "price": 300, "display": "300 – 1 500 ₽"}, {"name": "Установка фартуков", "unit": "пог. м", "price": 500, "display": "500 – 3 000 ₽"}, {"name": "Установка пластикового фартука", "unit": "пог. м", "price": 1000, "display": "1 000 – 2 000 ₽"}, {"name": "Установка фартука из МДФ", "unit": "пог. м", "price": 1000, "display": "1 000 – 2 000 ₽"}, {"name": "Резка плитки (прямой рез)", "unit": "пог. м", "price": 250, "display": "250 ₽"}, {"name": "Резка плитки под 45 градусов", "unit": "пог. м", "price": 400, "display": "400 – 700 ₽"}, {"name": "Сверление отверстий в плитке", "unit": "шт.", "price": 250, "display": "250 – 500 ₽"}]}, {"category": "Демонтаж", "items": [{"name": "Демонтаж бытовой техники", "unit": "усл.", "price": 1500, "display": "1 500 – 5 000 ₽"}, {"name": "Демонтаж варочной панели", "unit": "усл.", "price": 2000, "display": "от 2 000 ₽"}, {"name": "Демонтаж встроенного холодильника", "unit": "усл.", "price": 2500, "display": "от 2 500 ₽"}, {"name": "Демонтаж духового шкафа", "unit": "усл.", "price": 1500, "display": "от 1 500 ₽"}, {"name": "Демонтаж посудомоечной машины", "unit": "усл.", "price": 1500, "display": "от 1 500 ₽"}, {"name": "Демонтаж стиральной машины", "unit": "усл.", "price": 1500, "display": "от 1 500 ₽"}, {"name": "Демонтаж электроплиты", "unit": "усл.", "price": 1500, "display": "от 1 500 ₽"}, {"name": "Демонтаж плитки", "unit": "м²", "price": 1500, "display": "1 500 – 3 000 ₽"}, {"name": "Демонтаж плиточного клея", "unit": "м²", "price": 800, "display": "от 800 ₽"}, {"name": "Разборка мебели", "unit": "усл.", "price": 1500, "display": "от 1 500 ₽"}]}, {"category": "Сборка мебели", "items": [{"name": "Сборка мебели", "unit": "усл.", "price": 1500, "display": "1 500 – 10 000 ₽"}, {"name": "Сборка деревянного шкафа", "unit": "усл.", "price": 2000, "display": "2 000 – 7 000 ₽"}, {"name": "Сборка дивана", "unit": "шт.", "price": 1500, "display": "1 500 – 5 000 ₽"}, {"name": "Сборка комода", "unit": "шт.", "price": 1000, "display": "1 000 – 3 000 ₽"}, {"name": "Сборка кресел", "unit": "шт.", "price": null, "display": "по запросу"}, {"name": "Сборка кровати", "unit": "шт.", "price": 2000, "display": "2 000 – 4 000 ₽"}, {"name": "Сборка стеллажей", "unit": "шт.", "price": null, "display": "по запросу"}, {"name": "Сборка тумбы", "unit": "шт.", "price": 1000, "display": "1 000 – 2 500 ₽"}, {"name": "Сборка шкафа", "unit": "шт.", "price": null, "display": "по запросу"}]}, {"category": "Подключение техники", "items": [{"name": "Подключение микроволновой печи", "unit": "усл.", "price": 1500, "display": "от 1 500 ₽"}, {"name": "Подключение посудомоечной машины", "unit": "усл.", "price": 1500, "display": "от 1 500 ₽"}, {"name": "Подключение стиральных машин", "unit": "усл.", "price": 1500, "display": "от 1 500 ₽"}, {"name": "Подключение электрических плит", "unit": "усл.", "price": 1500, "display": "от 1 500 ₽"}, {"name": "Установка сушильной машины", "unit": "усл.", "price": 1500, "display": "от 1 500 ₽"}, {"name": "Установка холодильника", "unit": "усл.", "price": 1500, "display": "1 500 – 3 500 ₽"}, {"name": "Установка электропечи", "unit": "усл.", "price": 1500, "display": "от 1 500 ₽"}]}, {"category": "Навеска и мелкий монтаж", "items": [{"name": "Навеска предметов интерьера", "unit": "шт.", "price": 500, "display": "от 500 ₽"}, {"name": "Навес полок", "unit": "шт.", "price": 500, "display": "500 ₽"}, {"name": "Навеска телевизоров", "unit": "шт.", "price": 3500, "display": "3 500 ₽"}, {"name": "Установка кронштейна", "unit": "шт.", "price": null, "display": "по запросу"}]}];
 const fields=['project','estimateNumber','date','customer','contractor','address','contact','requisites','notes','discount','vat','overhead','reserve'];
-const n=v=>Number.isFinite(Number(v))?Math.max(0,Number(v)):0,round=v=>Math.round((v+Number.EPSILON)*100)/100,line=r=>round(n(r.qty)*n(r.price)),rate=v=>Math.min(100,n(v)),fmt=v=>new Intl.NumberFormat('ru-RU',{minimumFractionDigits:2,maximumFractionDigits:2}).format(v)+' ₽';
-function calculateEstimate(items,rates={}){const sub=round(items.reduce((s,r)=>s+line(r),0)),disc=round(sub*rate(rates.discount)/100),base=round(sub-disc),over=round(base*rate(rates.overhead)/100),res=round((base+over)*rate(rates.reserve)/100),tax=round((base+over+res)*rate(rates.vat)/100),total=round(base+over+res+tax);return {sub,disc,base,over,res,tax,total}}
+const fmt=v=>new Intl.NumberFormat('ru-RU',{minimumFractionDigits:2,maximumFractionDigits:2}).format(v)+' ₽';
+
+// Within 10^13 rubles the Number spacing is below half a kopeck, so every
+// returned cent stays distinct. Quantities, prices and monetary totals share the bound.
+const MAX_KOPECKS = 1000000000000000n;
+const ZERO_DECIMAL = {coefficient: 0n, places: 0};
+const FULL_PERCENT = {coefficient: 100n, places: 0};
+const pow10 = exponent => 10n ** BigInt(exponent);
+
+function estimateRangeError() {
+ return new RangeError('Превышен предел расчёта: 10 000 000 000 000 для количества, цены или денежной суммы.');
+}
+
+const DECIMAL_LITERAL = /^([+-]?)(\d*)(?:\.(\d*))?(?:e([+-]?\d+))?$/i;
+
+function estimateDecimal(value) {
+ const text = String(value ?? '').trim();
+ const match = DECIMAL_LITERAL.exec(text);
+ if (!match || !(match[2] || match[3])) {
+  // Retain legacy numeric values such as hexadecimal strings.
+  const legacy = Number(value);
+  if (!Number.isFinite(legacy) && /^(?:0x[0-9a-f]+|0b[01]+|0o[0-7]+)$/i.test(text)) throw estimateRangeError();
+  return Number.isFinite(legacy) && legacy !== 0 ? estimateDecimal(legacy) : ZERO_DECIMAL;
+ }
+ // Limit numeric tokens read from an imported file.
+ if (text.length > 4096) throw new RangeError('Превышен предел длины числа: 4096 символов.');
+ const fraction = match[3] || '';
+ const significant = (match[2] + fraction).replace(/^0+/, '');
+ if (!significant) return ZERO_DECIMAL;
+ const digits = significant.replace(/0+$/, '');
+ const position = significant.length - fraction.length + Number(match[4] || 0);
+ if (position > 14 || (position === 14 && digits !== '1')) throw estimateRangeError();
+ // Below this magnitude, multiplying by any allowed operand still rounds to zero.
+ if (position <= -16) return ZERO_DECIMAL;
+ // Bound work on unusually long numeric strings while keeping ample input precision.
+ if (digits.length > 1024) throw new RangeError('Превышен предел точности расчёта: 1024 значащие цифры.');
+ const scale = position - digits.length;
+ const magnitude = BigInt(digits) * pow10(Math.max(0, scale));
+ return {coefficient: match[1] === '-' ? -magnitude : magnitude, places: Math.max(0, -scale)};
+}
+
+function roundedInteger(coefficient, places) {
+ if (places <= 0) return coefficient * pow10(-places);
+ const divisor = pow10(places);
+ const magnitude = coefficient < 0n ? -coefficient : coefficient;
+ const rounded = (magnitude + divisor / 2n) / divisor;
+ return coefficient < 0n ? -rounded : rounded;
+}
+
+function rubles(kopecks) {
+ if (kopecks > MAX_KOPECKS || kopecks < -MAX_KOPECKS) throw estimateRangeError();
+ return Number(kopecks) / 100;
+}
+
+function round(value) {
+ const decimal = estimateDecimal(value);
+ return rubles(roundedInteger(decimal.coefficient, decimal.places - 2));
+}
+
+function decimalText(coefficient, places) {
+ if (places === 0) return String(coefficient);
+ const digits = String(coefficient).padStart(places + 1, '0');
+ const whole = digits.slice(0, -places), fraction = digits.slice(-places).replace(/0+$/, '');
+ return fraction ? whole + '.' + fraction : whole;
+}
+
+function exactOperand(value) {
+ const {coefficient, places} = estimateDecimal(value);
+ if (coefficient > 0n) return decimalText(coefficient, places);
+ // A positive operand can be too small to affect the calculation. Keep its
+ // scientific notation in the CSV without expanding an arbitrarily large exponent.
+ const raw = String(value ?? '').trim();
+ const match = DECIMAL_LITERAL.exec(raw);
+ if (match && match[1] !== '-' && /[1-9]/.test(match[2] + (match[3] || ''))) {
+  return raw.replace(/^\+/, '').toLowerCase();
+ }
+ return '0';
+}
+
+function displayDecimal({coefficient, places}, maxPlaces) {
+ if (places <= maxPlaces) return decimalText(coefficient, places);
+ const abbreviated = roundedInteger(coefficient, places - maxPlaces);
+ return '≈' + decimalText(abbreviated, maxPlaces);
+}
+
+function displayQuantity(value) {
+ const decimal = estimateDecimal(value);
+ if (decimal.coefficient <= 0n) return exactOperand(value) === '0' ? '0' : '≈0';
+ return displayDecimal(decimal, 6);
+}
+
+function displayUnitPrice(value) {
+ const decimal = estimateDecimal(value);
+ if (decimal.coefficient <= 0n) return (exactOperand(value) === '0' ? '' : '≈') + fmt(0);
+ const cents = roundedInteger(decimal.coefficient, decimal.places - 2);
+ return (decimal.places > 2 ? '≈' : '') + fmt(rubles(cents));
+}
+
+function lineKopecks(row) {
+ const qty = estimateDecimal(row.qty), price = estimateDecimal(row.price);
+ if (qty.coefficient <= 0n || price.coefficient <= 0n) return 0n;
+ return roundedInteger(qty.coefficient * price.coefficient, qty.places + price.places - 2);
+}
+
+function line(row) {
+ return rubles(lineKopecks(row));
+}
+
+function percentage(value) {
+ const decimal = estimateDecimal(value);
+ if (decimal.coefficient <= 0n) return ZERO_DECIMAL;
+ if (decimal.coefficient >= 100n * pow10(decimal.places)) return FULL_PERCENT;
+ return decimal;
+}
+
+function displayRate(value) {
+ return displayDecimal(percentage(value), 6);
+}
+
+function storedDecimal(value, decimal = estimateDecimal(value)) {
+ const number = Number(value);
+ const normalized = estimateDecimal(number);
+ if (normalized.coefficient === decimal.coefficient && normalized.places === decimal.places) return number;
+ return value;
+}
+
+function rate(value) {
+ const percent = percentage(value);
+ if (percent === ZERO_DECIMAL) return 0;
+ if (percent === FULL_PERCENT) return 100;
+ return storedDecimal(value, percent);
+}
+
+function markUp(kopecks, value) {
+ const percent = percentage(value);
+ if (percent === ZERO_DECIMAL) return 0n;
+ if (percent === FULL_PERCENT) return kopecks;
+ return roundedInteger(kopecks * percent.coefficient, percent.places + 2);
+}
+
+function calculateEstimate(items, rates = {}) {
+ const sub = items.reduce((sum, row) => sum + lineKopecks(row), 0n);
+ const disc = markUp(sub, rates.discount);
+ const base = sub - disc;
+ const over = markUp(base, rates.overhead);
+ const res = markUp(base + over, rates.reserve);
+ const tax = markUp(base + over + res, rates.vat);
+ const total = base + over + res + tax;
+ return {
+  sub: rubles(sub), disc: rubles(disc), base: rubles(base), over: rubles(over),
+  res: rubles(res), tax: rubles(tax), total: rubles(total)
+ };
+}
+
 function rowKind(r){return r.kind==='material'||(!r.kind&&r.category==='Материалы')?'material':r.kind==='other'||(!r.kind&&['Аренда техники','Доставка','Прочее'].includes(r.category))?'other':'work'}
-function roomTotals(items){const groups=new Map();let work=0,material=0,other=0;for(const r of items){const name=(r.room||'').trim()||'Без помещения',key=name.toLocaleLowerCase('ru'),kind=rowKind(r),amount=line(r);if(!groups.has(key))groups.set(key,{name,work:0,material:0,other:0,total:0});const g=groups.get(key);g[kind]=round(g[kind]+amount);g.total=round(g.total+amount);if(kind==='work')work=round(work+amount);else if(kind==='material')material=round(material+amount);else other=round(other+amount)}return {work,material,other,groups:[...groups.values()]}}
+
+function roomTotals(items) {
+ const groups = new Map(), categories = {work: 0n, material: 0n, other: 0n};
+ for (const row of items) {
+  const name = (row.room || '').trim() || 'Без помещения';
+  const key = name.toLocaleLowerCase('ru'), kind = rowKind(row), amount = lineKopecks(row);
+  if (!groups.has(key)) groups.set(key, {name, work: 0n, material: 0n, other: 0n, total: 0n});
+  const group = groups.get(key);
+  group[kind] += amount;
+  group.total += amount;
+  categories[kind] += amount;
+ }
+ const {work, material, other} = categories;
+ if (work + material + other > MAX_KOPECKS) throw estimateRangeError();
+ return {work: rubles(work), material: rubles(material), other: rubles(other), groups: [...groups.values()].map(group => ({
+  name: group.name, work: rubles(group.work), material: rubles(group.material),
+  other: rubles(group.other), total: rubles(group.total)
+ }))};
+}
 const record=v=>v!==null&&typeof v==='object'&&!Array.isArray(v);
 const own=(o,k)=>Object.prototype.hasOwnProperty.call(o,k);
 const scalar=v=>typeof v==='string'||(typeof v==='number'&&Number.isFinite(v));
@@ -125,9 +295,37 @@ const numeric=v=>scalar(v)&&Number.isFinite(Number(v));
 function requireData(ok,label){if(!ok)throw new Error('Некорректные данные: '+label+'. Текущие данные не изменены.')}
 function validateBrand(v){requireData(record(v),'фирменное оформление');for(const k of ['name','mark','color'])if(own(v,k))requireData(typeof v[k]==='string','поле оформления '+k);if(v.color)requireData(/^#[0-9a-f]{6}$/i.test(v.color),'цвет компании')}
 function validateLogo(v){requireData(typeof v==='string'&&(v===''||(v.length<=3*1024*1024&&/^data:image\/(?:png|jpeg|webp|svg\+xml);base64,[A-Za-z0-9+/]*={0,2}$/i.test(v))),'логотип')}
-function validateCatalog(v){requireData(Array.isArray(v),'каталог');for(const g of v){requireData(record(g)&&typeof g.category==='string'&&Array.isArray(g.items),'группа каталога');for(const x of g.items){requireData(record(x)&&typeof x.name==='string'&&typeof x.unit==='string'&&(x.price===null||numeric(x.price))&&typeof x.display==='string','услуга каталога')}}}
+function validateCatalog(v) {
+ requireData(Array.isArray(v), 'каталог');
+ for (const group of v) {
+  requireData(record(group) && typeof group.category === 'string' && Array.isArray(group.items), 'группа каталога');
+  for (const item of group.items) {
+   requireData(record(item) && typeof item.name === 'string' && typeof item.unit === 'string' &&
+    (item.price === null || numeric(item.price)) && typeof item.display === 'string', 'услуга каталога');
+   if (item.price !== null) estimateDecimal(item.price);
+  }
+ }
+}
 function validateMode(v){requireData(v==='ready'||v==='custom','источник каталога')}
-function validateSnapshot(v){requireData(record(v)&&record(v.fields)&&Array.isArray(v.rows),'структура сметы');if(own(v,'version'))requireData(Number.isInteger(v.version)&&v.version>=1&&v.version<=4,'версия сметы');for(const k of fields)if(own(v.fields,k))requireData(scalar(v.fields[k]),'поле сметы '+k);for(const r of v.rows){requireData(record(r),'позиция сметы');for(const k of ['name','category','unit','room'])if(own(r,k))requireData(typeof r[k]==='string','текст позиции');if(own(r,'kind'))requireData(['work','material','other'].includes(r.kind),'тип позиции');for(const k of ['qty','price'])requireData(numeric(r[k]),'число позиции '+k);requireData(Number.isFinite(n(r.qty)*n(r.price)),'сумма позиции')}if(own(v,'customCatalog'))validateCatalog(v.customCatalog);if(own(v,'catalogMode'))validateMode(v.catalogMode);if(own(v,'brandSettings'))validateBrand(v.brandSettings);if(own(v,'brandLogo'))validateLogo(v.brandLogo);return v}
+function validateSnapshot(v) {
+ requireData(record(v) && record(v.fields) && Array.isArray(v.rows), 'структура сметы');
+ if (own(v, 'version')) requireData(Number.isInteger(v.version) && v.version >= 1 && v.version <= 4, 'версия сметы');
+ for (const key of fields) if (own(v.fields, key)) requireData(scalar(v.fields[key]), 'поле сметы ' + key);
+ for (const row of v.rows) {
+  requireData(record(row), 'позиция сметы');
+  for (const key of ['name', 'category', 'unit', 'room']) {
+   if (own(row, key)) requireData(typeof row[key] === 'string', 'текст позиции');
+  }
+  if (own(row, 'kind')) requireData(['work', 'material', 'other'].includes(row.kind), 'тип позиции');
+  for (const key of ['qty', 'price']) requireData(numeric(row[key]), 'число позиции ' + key);
+ }
+ calculateEstimate(v.rows, v.fields);
+ if (own(v, 'customCatalog')) validateCatalog(v.customCatalog);
+ if (own(v, 'catalogMode')) validateMode(v.catalogMode);
+ if (own(v, 'brandSettings')) validateBrand(v.brandSettings);
+ if (own(v, 'brandLogo')) validateLogo(v.brandLogo);
+ return v;
+}
 function csvCell(value,textField=false){let s=String(value??'');if(textField&&(/^[\s\uFEFF\u200B]*[=+\-@＝＋－＠]/u.test(s)||/^[\t\r\n]/.test(s)))s="'"+s;return '"'+s.replace(/"/g,'""')+'"'}
 const PALETTE=[['Лайм','#c8ff35'],['Синий','#2563eb'],['Голубой','#0ea5e9'],['Зелёный','#15803d'],['Оранжевый','#f97316'],['Красный','#dc2626'],['Фиолетовый','#7c3aed'],['Бирюзовый','#0d9488'],['Золотой','#d4a853'],['Графит','#475569'],['Розовый','#db2777'],['Серебро','#cbd5e1']];
 const PROJECTS_KEY='smeta-pro-projects-v1',DRAFT_KEY='smeta-pro-draft-v1',CATALOG_KEY='smeta-pro-custom-catalog-v1',MODE_KEY='smeta-pro-catalog-mode-v1',BRAND_SETTINGS_KEY='smeta-pro-brand-settings-v1',BRAND_LOGO_KEY='smeta-pro-brand-logo-v1',UI_KEY='smeta-pro-interface-density-v1';
@@ -372,7 +570,7 @@ function makeEstimatePdf(d,brand={},logo=null){
  const typeLabels={work:'Работа',material:'Материал',other:'Прочее'};
  rows.forEach((r,i)=>{
   const description=[r.name||'Без названия',[r.category,r.room,typeLabels[rowKind(r)]].filter(Boolean).join(' · ')].filter(Boolean).join('\n');
-  const values=[i+1,description,r.unit||'шт.',n(r.qty),fmt(n(r.price)),fmt(line(r))];
+  const values=[i+1,description,r.unit||'шт.',displayQuantity(r.qty),displayUnitPrice(r.price),fmt(line(r))];
   const wrapped=values.map((v,j)=>pdfWrap(v,widths[j]-8,regular,9));
   const count=Math.max(...wrapped.map(v=>v.length));let start=0;
   while(start<count){
@@ -387,7 +585,7 @@ function makeEstimatePdf(d,brand={},logo=null){
  if(!rows.length){paragraph('Нет позиций',10,'F1',muted);y+=5}
  y+=14;
  if(rooms.groups.length){ensure(45);paragraph('Итоги по помещениям (до начислений)',11,'F2');y+=3;for(const g of rooms.groups)paragraph(g.name+' · работы '+fmt(g.work)+' · материалы '+fmt(g.material)+(g.other?' · прочее '+fmt(g.other):'')+' · всего '+fmt(g.total),9);y+=12}
- const totals=[['Работы и материалы',fmt(t.sub)],['Скидка ('+rate(f.discount)+'%)','− '+fmt(t.disc)],['Накладные ('+rate(f.overhead)+'%)',fmt(t.over)],['Резерв ('+rate(f.reserve)+'%)',fmt(t.res)],['НДС / налог ('+rate(f.vat)+'%)',fmt(t.tax)],['Итого к оплате',fmt(t.total)]];
+ const totals=[['Работы и материалы',fmt(t.sub)],['Скидка ('+displayRate(f.discount)+'%)','− '+fmt(t.disc)],['Накладные ('+displayRate(f.overhead)+'%)',fmt(t.over)],['Резерв ('+displayRate(f.reserve)+'%)',fmt(t.res)],['НДС / налог ('+displayRate(f.vat)+'%)',fmt(t.tax)],['Итого к оплате',fmt(t.total)]];
  const x=right-330;ensure(132);
  totals.forEach(([label,value],i)=>{const last=i===totals.length-1,size=last?12:10,font=last?'F2':'F1';const valueWidth=fonts[font].width(value,size);if(valueWidth>155){paragraph(label, size,font,ink,x,330);paragraph(value,size,font,ink,x,330);return}if(last)rect(x,y,330,24,'0.91 0.94 0.97');text(label,x+7,y+3,size,font);text(value,right-7,y+3,size,font,ink,'right');y+=last?24:19;rule(x,y,right)});
  if(f.notes){y+=12;paragraph('Примечание: '+f.notes,10)}
@@ -417,7 +615,7 @@ function validateWorkspace(w){
   requireData(record(t)&&str(t.name,150)&&t.name.trim()&&record(t.rates)&&Array.isArray(t.rows),'шаблон');
   unique(t.id);
   for(const k of wsRates)requireData(numeric(t.rates[k])&&Number(t.rates[k])>=0&&Number(t.rates[k])<=100,'начисление шаблона');
-  validateSnapshot({fields:{},rows:t.rows});
+  validateSnapshot({fields:t.rates,rows:t.rows});
  }
  for(const c of w.customers){
   requireData(record(c)&&str(c.name,200)&&c.name.trim()&&str(c.phone,100)&&str(c.email,200)&&str(c.notes,3000)&&Array.isArray(c.objects),'заказчик');
@@ -718,16 +916,26 @@ function initCalculators(){
 }
 
 'use strict';
-const $=id=>document.getElementById(id), clone=o=>JSON.parse(JSON.stringify(o)), native=window.SmetaNative||null, STORAGE='smeta-pro-pwa-backup-v1', kindLabels={work:'Работа',material:'Материал',other:'Прочее'};
+const $=id=>document.getElementById(id), clone=o=>cloneData(o,new WeakMap()), native=window.SmetaNative||null, STORAGE='smeta-pro-pwa-backup-v1', kindLabels={work:'Работа',material:'Материал',other:'Прочее'};
+// Copy JSON data without turning shared historical metadata into repeated strings.
+function cloneData(value,seen){if(value===null||typeof value!=='object')return value;if(seen.has(value))return seen.get(value);const copy=Array.isArray(value)?[]:{};seen.set(value,copy);for(const [k,v] of Object.entries(value))Object.defineProperty(copy,k,{value:cloneData(v,seen),enumerable:true,writable:true,configurable:true});return copy}
 const today=()=>new Date(Date.now()-new Date().getTimezoneOffset()*60000).toISOString().slice(0,10);
 function blankSnapshot(){return {version:4,fields:Object.fromEntries(fields.map(k=>[k,k==='date'?today():['discount','vat','overhead','reserve'].includes(k)?0:''])),rows:[]}}
 function blankState(){return {draft:blankSnapshot(),projects:[],customCatalog:[],catalogMode:'ready',brandSettings:{name:'',mark:'СП',color:'#2563eb'},brandLogo:'',density:'comfortable',activeId:null,projectName:'',workspace:blankWorkspace()}}
 let state=blankState(), locked=false, currentScreen='estimate', rowEdit=null, serviceEdit=null, importMode='project';
 function snapshot(s=state){const d=clone(s.draft);delete d.activeProjectId;delete d.savedProjectName;return {...d,version:4,customCatalog:clone(s.customCatalog),catalogMode:s.catalogMode,brandSettings:clone(s.brandSettings),brandLogo:s.brandLogo}}
-function toBackup(s=state){const d=snapshot(s);if(s.activeId){d.activeProjectId=s.activeId;d.savedProjectName=s.projectName}return {app:'Smeta PRO',backupVersion:1,createdAt:new Date().toISOString(),pwaWorkspace:clone(s.workspace),storage:{[DRAFT_KEY]:JSON.stringify(d),[PROJECTS_KEY]:JSON.stringify(s.projects),[CATALOG_KEY]:JSON.stringify(s.customCatalog),[MODE_KEY]:s.catalogMode,[BRAND_SETTINGS_KEY]:JSON.stringify(s.brandSettings),...(s.brandLogo?{[BRAND_LOGO_KEY]:s.brandLogo}:{}),[UI_KEY]:s.density}}}
-function fromBackup(b){const st=validateBackup(b), d=JSON.parse(st[DRAFT_KEY]), projects=JSON.parse(st[PROJECTS_KEY]||'[]'), activeId=projects.some(p=>p.id===d.activeProjectId)?d.activeProjectId:null;return {...blankState(),workspace:workspaceFromBackup(b),draft:{...d,fields:{...blankSnapshot().fields,...d.fields}},projects,customCatalog:JSON.parse(st[CATALOG_KEY]||JSON.stringify(d.customCatalog||[])),catalogMode:st[MODE_KEY]||d.catalogMode||'ready',brandSettings:JSON.parse(st[BRAND_SETTINGS_KEY]||JSON.stringify(d.brandSettings||{})),brandLogo:st[BRAND_LOGO_KEY]||d.brandLogo||'',density:st[UI_KEY]||'comfortable',activeId,projectName:activeId?(d.savedProjectName||projects.find(p=>p.id===activeId).name):''}}
+const GLOBAL_META=['customCatalog','catalogMode','brandSettings','brandLogo'];
+const MAX_BACKUP_SIZE=18*1024*1024;
+const backupSizeError=()=>Error('Достигнут лимит приложения. Уменьшите объём данных или скачайте отдельную смету. Последняя сохранённая база не изменена.');
+function metaMatches(s){const encoded=new Map(),cache=new Map();return (k,v)=>{if(v===s[k])return true;if(!v||typeof v!=='object'||!s[k]||typeof s[k]!=='object')return false;if(!cache.has(k)){cache.set(k,new WeakMap());encoded.set(k,JSON.stringify(s[k]))}const checked=cache.get(k);if(!checked.has(v))checked.set(v,JSON.stringify(v)===encoded.get(k));return checked.get(v)}}
+function compactSnapshot(d,matches){const result={...d};for(const k of GLOBAL_META)if(own(result,k)&&matches(k,result[k]))delete result[k];return result}
+function expandSnapshot(d,shared,matches){const result={...d};for(const k of GLOBAL_META)if(!own(result,k)||matches(k,result[k]))result[k]=shared[k];return result}
+function serializeProjects(projects,matches){let size=2;const parts=[];for(const p of projects){const raw=JSON.stringify({...p,data:compactSnapshot(p.data,matches)});size+=raw.length+(parts.length?1:0);if(size>MAX_BACKUP_SIZE)throw backupSizeError();parts.push(raw)}return '['+parts.join(',')+']'}
+function toBackup(s=state){const matches=metaMatches(s),d=compactSnapshot(snapshot(s),matches);if(s.activeId){d.activeProjectId=s.activeId;d.savedProjectName=s.projectName}const projects=serializeProjects(s.projects,matches);return {app:'Smeta PRO',backupVersion:1,createdAt:new Date().toISOString(),pwaWorkspace:clone(s.workspace),storage:{[DRAFT_KEY]:JSON.stringify(d),[PROJECTS_KEY]:projects,[CATALOG_KEY]:JSON.stringify(s.customCatalog),[MODE_KEY]:s.catalogMode,[BRAND_SETTINGS_KEY]:JSON.stringify(s.brandSettings),[BRAND_LOGO_KEY]:s.brandLogo,[UI_KEY]:s.density}}}
+function fromBackup(b){const st=validateBackup(b), d=JSON.parse(st[DRAFT_KEY]), projects=JSON.parse(st[PROJECTS_KEY]||'[]'), activeId=projects.some(p=>p.id===d.activeProjectId)?d.activeProjectId:null;const s={...blankState(),workspace:workspaceFromBackup(b),customCatalog:JSON.parse(st[CATALOG_KEY]||JSON.stringify(d.customCatalog||[])),catalogMode:st[MODE_KEY]||d.catalogMode||'ready',brandSettings:JSON.parse(st[BRAND_SETTINGS_KEY]||JSON.stringify(d.brandSettings||{})),brandLogo:own(st,BRAND_LOGO_KEY)?st[BRAND_LOGO_KEY]:(d.brandLogo||''),density:st[UI_KEY]||'comfortable',activeId,projectName:activeId?(d.savedProjectName||projects.find(p=>p.id===activeId).name):''};const shared=clone(Object.fromEntries(GLOBAL_META.map(k=>[k,s[k]]))),matches=metaMatches(s);s.draft=expandSnapshot({...d,fields:{...blankSnapshot().fields,...d.fields}},shared,matches);s.projects=projects.map(p=>({...p,data:expandSnapshot(p.data,shared,matches)}));return s}
+
 let db=null, revision=0, busy=false, draftTask=null, draftGeneration=0, storageError=false, recoveryRaw=null;
-function payloadRaw(s){const payload=toBackup(s);validateBackup(payload);validateWorkspace(payload.pwaWorkspace);const raw=JSON.stringify(payload);if(new Blob([raw]).size>18*1024*1024)throw Error('Достигнут лимит приложения. Скачайте резервную копию.');return raw}
+function payloadRaw(s){const payload=toBackup(s);validateBackup(payload);validateWorkspace(payload.pwaWorkspace);const raw=JSON.stringify(payload);if(new Blob([raw]).size>MAX_BACKUP_SIZE)throw backupSizeError();return raw}
 async function write(s){if(locked)throw Error('Хранилище недоступно');const raw=payloadRaw(s);if(native){if(!native.writeData(raw))throw Error('Не удалось записать файл данных')}else{revision=await writeRecord(db,raw,revision)}}
 function status(message,error=false){storageError=error;$('status').textContent=message;$('status').classList.toggle('error',error);$('storageWarning').hidden=!error;$('storageWarning').textContent=error?message:''}
 function fileStatus(message){if(!storageError&&!busy&&!draftTask)status(message)}
@@ -795,25 +1003,137 @@ function field(id,label,opts={}){const box=el('div','field'+(opts.full?' span':'
 const mainFields=[['project','Объект',{full:true,placeholder:'Ремонт квартиры'}],['customer','Заказчик',{full:true}],['estimateNumber','Номер сметы',{}],['date','Дата',{type:'date'}],['address','Адрес объекта',{full:true}]];
 const extraFields=[['contractor','Подрядчик',{full:true}],['contact','Телефон / e-mail',{full:true}],['requisites','Реквизиты',{full:true}],['notes','Примечание',{full:true,type:'textarea'}]];
 const rateFields=[['discount','Скидка (%)'],['overhead','Накладные (%)'],['reserve','Резерв (%)'],['vat','Налог / НДС (%)']];
-function initForm(){for(const [id,title,opts] of [...mainFields,...extraFields]){const parent=mainFields.some(x=>x[0]===id)?$('fieldGrid'):$('extraFields');parent.append(field(id,title,opts));$(id).oninput=()=>{state.draft.fields[id]=$(id).value;saveDraft()}}for(const [id,title] of rateFields){$('rateGrid').append(field(id,title,{type:'number',max:100}));$(id).oninput=()=>{state.draft.fields[id]=$(id).value;renderTotals();saveDraft()}}}
+function acceptEstimateNumbers(rows, rates=state.draft.fields) {
+ try { calculateEstimate(rows, rates); return true }
+ catch (error) { message(error.message); return false }
+}
+function initForm() {
+ for (const [id, title, opts] of [...mainFields, ...extraFields]) {
+  const parent = mainFields.some(x=>x[0]===id) ? $('fieldGrid') : $('extraFields');
+  parent.append(field(id,title,opts));
+  $(id).oninput=()=>{state.draft.fields[id]=$(id).value;saveDraft()};
+ }
+ for (const [id, title] of rateFields) {
+  $('rateGrid').append(field(id,title,{type:'number',max:100}));
+  const input = $(id);
+  input.oninput = () => {
+   if (input.validity.badInput) return;
+   const rates = {...state.draft.fields, [id]: input.value};
+   if (!acceptEstimateNumbers(state.draft.rows, rates)) {
+    input.value = state.draft.fields[id] ?? '';
+    return;
+   }
+   state.draft.fields = rates;
+   renderTotals();
+   saveDraft();
+  };
+ }
+}
 function linePair(parent,label,value,cls='sumLine'){const r=el('div',cls);r.append(el('span','',label),el('strong','',value));parent.append(r)}
 function renderTotals(){const t=calculateEstimate(state.draft.rows,state.draft.fields),b=roomTotals(state.draft.rows);$('grand').textContent=fmt(t.total);$('workTotal').textContent=fmt(b.work);$('matTotal').textContent=fmt(b.material);$('totals').replaceChildren();for(const [l,v] of [['Работы и материалы',fmt(t.sub)],...(b.other?[['В том числе прочее',fmt(b.other)]]:[]),['Скидка','− '+fmt(t.disc)],['Накладные',fmt(t.over)],['Резерв',fmt(t.res)],['НДС / налог',fmt(t.tax)],['Итого к оплате',fmt(t.total)]])linePair($('totals'),l,v);$('roomsCard').hidden=!b.groups.length;$('roomList').replaceChildren();for(const g of b.groups){const box=el('div','roomLine'),left=el('div');left.append(el('strong','',g.name),el('div','muted','Работы '+fmt(g.work)+' · Материалы '+fmt(g.material)+(g.other?' · Прочее '+fmt(g.other):'')));box.append(left,el('strong','',fmt(g.total)));$('roomList').append(box)}}
 function matches(values,q){return values.some(v=>String(v??'').toLocaleLowerCase('ru').includes(q))}
 let rowLimit=50;
-function renderRows(){const q=$('rowSearch').value.trim().toLocaleLowerCase('ru'),kind=$('typeFilter').value,all=state.draft.rows,found=all.map((r,i)=>({r,i})).filter(({r})=>(!kind||rowKind(r)===kind)&&matches([r.name,r.room,r.category,r.unit],q));$('rowCount').textContent=(found.length===all.length?'':found.length+' / ')+all.length;$('rowList').replaceChildren();if(!found.length)$('rowList').append(el('div','empty',all.length?'Ничего не найдено':'Добавьте первую работу или материал'));for(const {r,i} of found.slice(0,rowLimit)){const card=el('div','item'),top=el('div','itemTop');top.append(el('div','itemTitle',(i+1)+'. '+(r.name||'Без названия')),el('div','itemSum',fmt(line(r))));card.append(top,el('div','meta',[r.room||'Без помещения',kindLabels[rowKind(r)],n(r.qty)+' '+(r.unit||'шт.'),fmt(n(r.price))+' за ед.'].join(' · ')));const a=el('div','itemActions');a.append(btn('Изменить',()=>openRow(i)),btn('Копия',()=>{state.draft.rows.splice(i+1,0,clone(r));saveDraft();renderRows();renderTotals()}),btn('↑',()=>moveRow(i,-1)),btn('↓',()=>moveRow(i,1)));a.children[2].disabled=i===0||!!q||!!kind;a.children[3].disabled=i===all.length-1||!!q||!!kind;card.append(a);$('rowList').append(card)}if(found.length>rowLimit)$('rowList').append(btn('Показать ещё '+Math.min(50,found.length-rowLimit),()=>{rowLimit+=50;renderRows()},'small'))}
+function renderRows(){const q=$('rowSearch').value.trim().toLocaleLowerCase('ru'),kind=$('typeFilter').value,all=state.draft.rows,found=all.map((r,i)=>({r,i})).filter(({r})=>(!kind||rowKind(r)===kind)&&matches([r.name,r.room,r.category,r.unit],q));$('rowCount').textContent=(found.length===all.length?'':found.length+' / ')+all.length;$('rowList').replaceChildren();if(!found.length)$('rowList').append(el('div','empty',all.length?'Ничего не найдено':'Добавьте первую работу или материал'));for(const {r,i} of found.slice(0,rowLimit)){const card=el('div','item'),top=el('div','itemTop');top.append(el('div','itemTitle',(i+1)+'. '+(r.name||'Без названия')),el('div','itemSum',fmt(line(r))));card.append(top,el('div','meta',[r.room||'Без помещения',kindLabels[rowKind(r)],displayQuantity(r.qty)+' '+(r.unit||'шт.'),displayUnitPrice(r.price)+' за ед.'].join(' · ')));const a=el('div','itemActions');a.append(btn('Изменить',()=>openRow(i)),btn('Копия',()=>copyRow(i)),btn('↑',()=>moveRow(i,-1)),btn('↓',()=>moveRow(i,1)));a.children[2].disabled=i===0||!!q||!!kind;a.children[3].disabled=i===all.length-1||!!q||!!kind;card.append(a);$('rowList').append(card)}if(found.length>rowLimit)$('rowList').append(btn('Показать ещё '+Math.min(50,found.length-rowLimit),()=>{rowLimit+=50;renderRows()},'small'))}
+function copyRow(index) {
+ const rows = [...state.draft.rows];
+ rows.splice(index + 1, 0, clone(rows[index]));
+ if (!acceptEstimateNumbers(rows)) return;
+ state.draft.rows = rows;
+ saveDraft();
+ renderRows();
+ renderTotals();
+}
 function moveRow(i,d){const j=i+d,rows=state.draft.rows;if(j<0||j>=rows.length||$('rowSearch').value||$('typeFilter').value)return;[rows[i],rows[j]]=[rows[j],rows[i]];saveDraft();renderRows()}
 function renderEstimate(){for(const k of fields)if($(k))$(k).value=state.draft.fields[k]??'';renderRows();renderTotals()}
 function resetSearch(){$('rowSearch').value='';$('typeFilter').value='';rowLimit=50}
 function openRow(i=null,seed={}){rowEdit=i;const r=i===null?seed:state.draft.rows[i];$('rowDialogTitle').textContent=i===null?'Новая позиция':'Изменить позицию';$('rowDelete').hidden=i===null;for(const [key,value] of Object.entries({name:r.name||'',room:r.room||'',category:r.category||'Работы',kind:rowKind(r),unit:r.unit||'шт.',qty:r.qty??1,price:r.price??0}))$('row_'+key).value=value;$('rowDialog').showModal()}
-function initRowForm(){for(const [k,l,o] of [['name','Наименование',{full:true,required:true}],['room','Помещение',{full:true,placeholder:'Кухня'}],['category','Категория',{full:true}],['kind','Тип',{options:Object.entries(kindLabels)}],['unit','Единица',{}],['qty','Количество',{type:'number',required:true}],['price','Цена, ₽',{type:'number',required:true}]])$('rowFields').append(field('row_'+k,l,o));$('rowCancel').onclick=()=>$('rowDialog').close();$('rowForm').onsubmit=e=>{e.preventDefault();const r=Object.fromEntries(['name','room','category','kind','unit','qty','price'].map(k=>[k,$('row_'+k).value.trim()]));if(!r.name||!numeric(r.qty)||!numeric(r.price)||Number(r.qty)<0||Number(r.price)<0||!Number.isFinite(n(r.qty)*n(r.price)))return message('Проверьте название, количество и цену.');if(rowEdit===null){state.draft.rows.push(r);resetSearch();rowLimit=Math.max(50,state.draft.rows.length)}else state.draft.rows[rowEdit]={...state.draft.rows[rowEdit],...r};saveDraft();$('rowDialog').close();go('estimate');renderEstimate()};$('rowDelete').onclick=async()=>{if(rowEdit!==null&&await message('Удалить эту позицию?',true)){state.draft.rows.splice(rowEdit,1);saveDraft();$('rowDialog').close();renderEstimate()}}}
-function message(text,confirm=false){const d=$('messageDialog');if(d.open)return Promise.resolve(false);$('messageText').textContent=text;$('messageTitle').textContent=confirm?'Подтвердите действие':'Смета PRO';$('messageCancel').hidden=!confirm;$('messageOk').textContent=confirm?'Подтвердить':'ОК';return new Promise(resolve=>{d.addEventListener('close',()=>resolve(d.returnValue==='yes'),{once:true});d.showModal()})}
+function initRowForm() {
+ for (const [key,label,options] of [
+  ['name','Наименование',{full:true,required:true}],['room','Помещение',{full:true,placeholder:'Кухня'}],
+  ['category','Категория',{full:true}],['kind','Тип',{options:Object.entries(kindLabels)}],['unit','Единица',{}],
+  ['qty','Количество',{type:'number',required:true}],['price','Цена, ₽',{type:'number',required:true}]
+ ]) $('rowFields').append(field('row_'+key,label,options));
+ $('rowCancel').onclick = () => $('rowDialog').close();
+ $('rowForm').onsubmit = event => {
+  event.preventDefault();
+  const row = Object.fromEntries(['name','room','category','kind','unit','qty','price'].map(key=>[key,$('row_'+key).value.trim()]));
+  if (!row.name || !row.qty || !row.price || !numeric(row.qty) || !numeric(row.price) ||
+   Number(row.qty) < 0 || Number(row.price) < 0) return message('Проверьте название, количество и цену.');
+  const rows = [...state.draft.rows];
+  if (rowEdit === null) rows.push(row);
+  else rows[rowEdit] = {...rows[rowEdit], ...row};
+  if (!acceptEstimateNumbers(rows)) return;
+  state.draft.rows = rows;
+  if (rowEdit === null) {
+   resetSearch();
+   rowLimit = Math.max(50, rows.length);
+  }
+  saveDraft();
+  $('rowDialog').close();
+  go('estimate');
+  renderEstimate();
+ };
+ $('rowDelete').onclick = async () => {
+  if (rowEdit !== null && await message('Удалить эту позицию?',true)) {
+   state.draft.rows.splice(rowEdit,1);
+   saveDraft();
+   $('rowDialog').close();
+   renderEstimate();
+  }
+ };
+}
+function message(text,confirm=false){const d=$('messageDialog');if(d.open)return Promise.resolve(false);d.returnValue='';$('messageText').textContent=text;$('messageTitle').textContent=confirm?'Подтвердите действие':'Смета PRO';$('messageCancel').hidden=!confirm;$('messageOk').textContent=confirm?'Подтвердить':'ОК';return new Promise(resolve=>{d.addEventListener('close',()=>resolve(d.returnValue==='yes'),{once:true});d.showModal()})}
 function go(name){currentScreen=name;for(const s of document.querySelectorAll('.screen'))s.hidden=s.id!==name;for(const b of document.querySelectorAll('[data-screen]'))b.setAttribute('aria-current',b.dataset.screen===(['templates','customers'].includes(name)?'projects':name==='calculators'?(calcBack==='more'?'more':'estimate'):name)?'page':'false');if(name==='projects')renderProjects();if(name==='calculators')renderCalculators();if(name==='templates')renderTemplates();if(name==='customers')renderCustomers();if(name==='catalog')renderCatalog();if(name==='company')renderCompany();if(name==='estimate')renderEstimate();window.scrollTo(0,0)}
 function nextNumber(s=state){const year=(String(s.draft.fields.date||today()).match(/^\d{4}/)||[today().slice(0,4)])[0];let max=0;for(const p of s.projects){const v=String(p.data?.fields?.estimateNumber||'');if(v.startsWith(year+'-')&&/^\d{1,9}$/.test(v.slice(5)))max=Math.max(max,Number(v.slice(5)))}return year+'-'+String(max+1).padStart(3,'0')}
 async function saveProject(){const s=clone(state);if(!String(s.draft.fields.estimateNumber||'').trim())s.draft.fields.estimateNumber=nextNumber(s);const now=Date.now(), old=s.projects.find(x=>x.id===s.activeId),id=old?.id||'p-'+now+'-'+Math.random().toString(36).slice(2,9),name=String(s.draft.fields.project||'').trim()||'Новая смета';const p={id,name,data:snapshot(s),createdAt:old?.createdAt||now,updatedAt:now};if(old)s.projects[s.projects.indexOf(old)]=p;else s.projects.push(p);s.activeId=id;s.projectName=name;if(await commit(s,'Смета сохранена в «Мои проекты»'))renderEstimate()}
 function renderProjects(){const q=$('projectSearch').value.trim().toLocaleLowerCase('ru'),root=$('projectList');root.replaceChildren();const found=[...state.projects].filter(p=>matches([p.name,p.data.fields.project,p.data.fields.customer,p.data.fields.address,p.data.fields.estimateNumber],q)).sort((a,b)=>(b.updatedAt||0)-(a.updatedAt||0));$('projectCount').textContent=found.length+' / '+state.projects.length;if(!found.length)root.append(el('div','empty','Нет сохранённых смет'));for(const p of found){const c=el('div','item'),top=el('div','itemTop');top.append(el('div','itemTitle',p.name),el('div','itemSum',fmt(calculateEstimate(p.data.rows,p.data.fields).total)));c.append(top,el('div','meta',[p.data.fields.estimateNumber?'№ '+p.data.fields.estimateNumber:'',p.data.fields.customer,p.data.fields.date].filter(Boolean).join(' · ')));const a=el('div','itemActions');a.append(btn('Открыть',async()=>{if(!await message('Открыть эту смету вместо текущего черновика?',true))return;const s=clone(state);s.draft=clone(p.data);s.draft.fields={...blankSnapshot().fields,...s.draft.fields};s.activeId=p.id;s.projectName=p.name;if(await commit(s)){resetSearch();go('estimate')}}),btn('Копия',async()=>{const s=clone(state),now=Date.now(),copy=clone(p);copy.id='p-'+now+'-'+Math.random().toString(36).slice(2,9);copy.name=p.name+' — копия';copy.data.fields.estimateNumber=nextNumber({...s,draft:copy.data});copy.createdAt=copy.updatedAt=now;s.projects.push(copy);if(await commit(s))renderProjects()}),btn('Удалить',async()=>{if(!await message('Удалить «'+p.name+'»?',true))return;const s=clone(state);s.projects=s.projects.filter(x=>x.id!==p.id);if(s.activeId===p.id){s.activeId=null;s.projectName=''}if(await commit(s))renderProjects()},'danger'));c.append(a);root.append(c)}}
 function renderCatalog(){$('catalogMode').value=state.catalogMode;const root=$('catalogList'),q=$('catalogSearch').value.trim().toLocaleLowerCase('ru');root.replaceChildren();const cat=state.catalogMode==='custom'?state.customCatalog:DEFAULT_CATALOG;let count=0;for(let gi=0;gi<cat.length;gi++){const g=cat[gi],found=g.items.map((r,i)=>({r,i})).filter(({r})=>matches([r.name,g.category],q));if(!found.length)continue;root.append(el('h3','groupHeading',g.category));for(const {r,i} of found){count++;const card=el('div','item'),top=el('div','itemTop');top.append(el('div','itemTitle',r.name),el('div','itemSum',r.display));card.append(top,el('div','meta',r.unit));const a=el('div','itemActions');a.append(btn('Добавить в смету',()=>openRow(null,{...r,category:g.category,qty:1,price:r.price??0}),'primary'));if(state.catalogMode==='custom')a.append(btn('Изменить',()=>openService(gi,i)));card.append(a);root.append(card)}}if(!count)root.append(el('div','empty','Услуги не найдены'))}
 function openService(gi=null,i=null){serviceEdit=gi===null?null:{gi,i};const g=gi===null?null:state.customCatalog[gi],r=g?.items[i]||{};$('serviceTitle').textContent=g?'Изменить услугу':'Новая услуга';$('serviceDelete').hidden=!g;for(const [k,v] of Object.entries({category:g?.category||'',name:r.name||'',unit:r.unit||'шт.',price:r.price??''}))$('svc_'+k).value=v;$('serviceDialog').showModal()}
-function initServiceForm(){for(const [k,l,o] of [['category','Категория',{full:true,required:true}],['name','Наименование',{full:true,required:true}],['unit','Ед. изм.',{}],['price','Цена, ₽',{type:'number'}]])$('serviceFields').append(field('svc_'+k,l,o));$('serviceCancel').onclick=()=>$('serviceDialog').close();$('serviceForm').onsubmit=async e=>{e.preventDefault();const cat=$('svc_category').value.trim(),name=$('svc_name').value.trim(),unit=$('svc_unit').value.trim()||'шт.',raw=$('svc_price').value.trim(),price=raw===''?null:Number(raw);if(!cat||!name||(price!==null&&(!Number.isFinite(price)||price<0)))return message('Проверьте название, категорию и цену.');const s=clone(state);if(serviceEdit)s.customCatalog[serviceEdit.gi].items.splice(serviceEdit.i,1);let g=s.customCatalog.find(x=>x.category.toLocaleLowerCase('ru')===cat.toLocaleLowerCase('ru'));if(g?.items.some(x=>x.name.toLocaleLowerCase('ru')===name.toLocaleLowerCase('ru')))return message('Такая услуга уже есть в категории.');if(!g){g={category:cat,items:[]};s.customCatalog.push(g)}g.items.push({name,unit,price,display:price===null?'по запросу':fmt(price)});s.customCatalog=s.customCatalog.filter(x=>x.items.length);s.catalogMode='custom';if(await commit(s)){$('serviceDialog').close();renderCatalog()}};$('serviceDelete').onclick=async()=>{if(!serviceEdit||!await message('Удалить услугу?',true))return;const s=clone(state);s.customCatalog[serviceEdit.gi].items.splice(serviceEdit.i,1);s.customCatalog=s.customCatalog.filter(x=>x.items.length);if(await commit(s)){$('serviceDialog').close();renderCatalog()}}}
+function initServiceForm() {
+ for (const [key,label,options] of [
+  ['category','Категория',{full:true,required:true}],['name','Наименование',{full:true,required:true}],
+  ['unit','Ед. изм.',{}],['price','Цена, ₽',{type:'number'}]
+ ]) $('serviceFields').append(field('svc_'+key,label,options));
+ $('serviceCancel').onclick = () => $('serviceDialog').close();
+ $('serviceForm').onsubmit = async event => {
+  event.preventDefault();
+  const category = $('svc_category').value.trim(), name = $('svc_name').value.trim();
+  const unit = $('svc_unit').value.trim() || 'шт.', raw = $('svc_price').value.trim();
+  if (!category || !name || $('svc_price').validity.badInput || !numeric(raw) || Number(raw) < 0) {
+   return message('Проверьте название, категорию и цену.');
+  }
+  let price = null;
+  try { if (raw !== '') price = storedDecimal(raw) }
+  catch (error) { return message(error.message) }
+  const next = clone(state);
+  if (serviceEdit) next.customCatalog[serviceEdit.gi].items.splice(serviceEdit.i, 1);
+  let group = next.customCatalog.find(x=>x.category.toLocaleLowerCase('ru')===category.toLocaleLowerCase('ru'));
+  if (group?.items.some(x=>x.name.toLocaleLowerCase('ru')===name.toLocaleLowerCase('ru'))) {
+   return message('Такая услуга уже есть в категории.');
+  }
+  if (!group) {
+   group = {category, items:[]};
+   next.customCatalog.push(group);
+  }
+  group.items.push({name, unit, price, display:price === null ? 'по запросу' : displayUnitPrice(raw)});
+  next.customCatalog = next.customCatalog.filter(x=>x.items.length);
+  next.catalogMode = 'custom';
+  if (await commit(next)) {
+   $('serviceDialog').close();
+   renderCatalog();
+  }
+ };
+ $('serviceDelete').onclick = async () => {
+  if (!serviceEdit || !await message('Удалить услугу?',true)) return;
+  const next = clone(state);
+  next.customCatalog[serviceEdit.gi].items.splice(serviceEdit.i,1);
+  next.customCatalog = next.customCatalog.filter(x=>x.items.length);
+  if (await commit(next)) {
+   $('serviceDialog').close();
+   renderCatalog();
+  }
+ };
+}
 function applyBrand(){const b=state.brandSettings||{},color=/^#[0-9a-f]{6}$/i.test(b.color)?b.color:'#2563eb';const rgb=[1,3,5].map(i=>parseInt(color.slice(i,i+2),16)/255),l=rgb.map(x=>x<=.04045?x/12.92:((x+.055)/1.055)**2.4).reduce((a,v,i)=>a+v*[.2126,.7152,.0722][i],0);document.documentElement.style.setProperty('--accent',color);document.documentElement.style.setProperty('--accentText',l>.179?'#111':'#fff');$('headerBrand').textContent=b.name||'Смета PRO';$('headerMark').replaceChildren();if(state.brandLogo){const img=el('img');img.src=state.brandLogo;img.alt='Логотип';$('headerMark').append(img)}else $('headerMark').textContent=b.mark||'СП'}
 function renderCompany(){const b=state.brandSettings;$('brandName').value=b.name||'';$('brandMark').value=b.mark||'СП';$('palette').replaceChildren();for(const [name,color] of PALETTE){const sw=btn('',()=>{state.brandSettings.color=color;saveDraft();applyBrand();renderCompany()},'swatch');sw.style.background=color;sw.setAttribute('aria-label',name);sw.setAttribute('aria-pressed',String(color===(b.color||'#2563eb')));$('palette').append(sw)}$('logoPreview').hidden=!state.brandLogo;if(state.brandLogo)$('logoPreview').src=state.brandLogo;else $('logoPreview').removeAttribute('src')}
 function fileName(extension){const f=state.draft.fields;const clean=v=>Array.from(String(v||'').replace(/[<>:"/\\|?*\x00-\x1f\x7f\u202a-\u202e\u2066-\u2069]/g,' ').replace(/\s+/g,' ').trim().replace(/^[. ]+|[. ]+$/g,'')).slice(0,45).join('');return ['Смета',clean(f.estimateNumber),clean(f.project),clean(f.customer)].filter(Boolean).join(' — ')+'.'+extension}
@@ -828,11 +1148,13 @@ function exportFile(name,mime,text){
   }catch(e){}
   download();
 }
-function csv(){const header=['№','Наименование','Категория','Ед.','Количество','Цена, ₽','Сумма, ₽','Помещение','Тип позиции','Номер сметы'];return '\uFEFF'+[header.map(v=>csvCell(v)).join(';'),...state.draft.rows.map((r,i)=>[csvCell(i+1),csvCell(r.name,true),csvCell(r.category,true),csvCell(r.unit,true),csvCell(n(r.qty)),csvCell(n(r.price)),csvCell(line(r)),csvCell(r.room||'',true),csvCell(kindLabels[rowKind(r)],true),csvCell(state.draft.fields.estimateNumber,true)].join(';'))].join('\r\n')}
+function exportBackup(){try{exportFile('smeta-pro-backup-'+today()+'.json','application/json',payloadRaw(state))}catch(e){message('Не удалось создать восстанавливаемую резервную копию: '+e.message)}}
+function csv(){const header=['№','Наименование','Категория','Ед.','Количество','Цена, ₽','Сумма, ₽','Помещение','Тип позиции','Номер сметы'];return '\uFEFF'+[header.map(v=>csvCell(v)).join(';'),...state.draft.rows.map((r,i)=>[csvCell(i+1),csvCell(r.name,true),csvCell(r.category,true),csvCell(r.unit,true),csvCell(exactOperand(r.qty)),csvCell(exactOperand(r.price)),csvCell(line(r)),csvCell(r.room||'',true),csvCell(kindLabels[rowKind(r)],true),csvCell(state.draft.fields.estimateNumber,true)].join(';'))].join('\r\n')}
 function pickImport(mode){importMode=mode;if(native)native.importFile();else $('importFile').click()}
-async function handleImport(raw){try{if(typeof raw!=='string'||new Blob([raw]).size>20*1024*1024)throw Error('Файл слишком большой');const obj=JSON.parse(raw);let next;if(importMode==='backup'){next=fromBackup(obj);const hasWorkspace=own(obj,'pwaWorkspace');if(!await message('Восстановить '+next.projects.length+' проектов и заменить текущие сметы, прайс и оформление? '+(hasWorkspace?'Шаблоны и заказчики также будут заменены.':'Текущие шаблоны и заказчики останутся.')+' Сначала сохраните свою резервную копию.',true))return;next.workspace=restoredWorkspace(obj,state.workspace)}else{validateSnapshot(obj);if(!await message('Открыть смету из файла вместо текущего черновика? Сохранённые проекты останутся.',true))return;next=clone(state);next.draft={...obj,fields:{...blankSnapshot().fields,...obj.fields}};next.activeId=null;next.projectName='';if(obj.brandSettings)next.brandSettings=obj.brandSettings;if(own(obj,'brandLogo'))next.brandLogo=obj.brandLogo;if(obj.customCatalog)next.customCatalog=obj.customCatalog;if(obj.catalogMode)next.catalogMode=obj.catalogMode}if(await commit(next,'Данные восстановлены')){applyBrand();resetSearch();go('estimate')}}catch(e){await message('Не удалось открыть файл: '+e.message)}}
-window.nativeLogo=raw=>{try{validateLogo(raw);state.brandLogo=raw;saveDraft();applyBrand();renderCompany()}catch(e){message(e.message)}};window.nativeImport=raw=>handleImport(raw);window.nativeResult=(ok,msg)=>{if(!ok)message(msg);else fileStatus(msg)};
-function buildPrint(){const d=snapshot(),f=d.fields,t=calculateEstimate(d.rows,f),b=roomTotals(d.rows),root=$('printDoc');root.replaceChildren();const head=el('div','printHeader');if(state.brandLogo){const img=el('img','logo');img.src=state.brandLogo;img.alt='Логотип';head.append(img)}const h=el('div');h.append(el('div','muted',state.brandSettings.name||'Смета PRO'),el('h1','','Смета на выполнение работ'+(f.estimateNumber?' № '+f.estimateNumber:'')));head.append(h);root.append(head,el('div','printMeta',[['Объект',f.project],['Заказчик',f.customer],['Дата',f.date],['Исполнитель',f.contractor||state.brandSettings.name],['Адрес',f.address],['Контакты',f.contact],['Реквизиты',f.requisites]].filter(x=>x[1]).map(x=>x.join(': ')).join('\n')));const table=el('table'),thead=el('thead'),tr=el('tr');for(const [s,w] of [['№','6%'],['Наименование / помещение','44%'],['Ед.','9%'],['Кол-во','10%'],['Цена','15%'],['Сумма','16%']]){const th=el('th','',s);th.style.width=w;tr.append(th)}thead.append(tr);table.append(thead);const tbody=el('tbody');d.rows.forEach((r,i)=>{const a=el('tr');for(const [j,v] of [i+1,r.name,r.unit,n(r.qty),fmt(n(r.price)),fmt(line(r))].entries()){const td=el('td','',String(v??''));if(j===1)td.append(el('div','muted',[r.category,r.room,kindLabels[rowKind(r)]].filter(Boolean).join(' · ')));a.append(td)}tbody.append(a)});table.append(tbody);root.append(table);if(b.groups.length){root.append(el('h3','','Итоги по помещениям (до начислений)'));for(const g of b.groups)linePair(root,g.name+' · работы '+fmt(g.work)+' · материалы '+fmt(g.material),fmt(g.total),'roomLine')}const totals=el('div','printTotals');for(const [l,v] of [['Работы и материалы',fmt(t.sub)],['Скидка ('+rate(f.discount)+'%)','− '+fmt(t.disc)],['Накладные ('+rate(f.overhead)+'%)',fmt(t.over)],['Резерв ('+rate(f.reserve)+'%)',fmt(t.res)],['НДС / налог ('+rate(f.vat)+'%)',fmt(t.tax)],['Итого к оплате',fmt(t.total)]])linePair(totals,l,v,l==='Итого к оплате'?'sumLine printTotal':'sumLine');root.append(totals);if(f.notes)root.append(el('p','printNote',f.notes));root.append(el('p','printNote','Предварительный расчёт. Объём и стоимость подлежат согласованию.'))}
+async function handleImport(raw){try{if(typeof raw!=='string'||new Blob([raw]).size>40*1024*1024)throw Error('Файл слишком большой');const obj=JSON.parse(raw);let next;if(importMode==='backup'){next=fromBackup(obj);const hasWorkspace=own(obj,'pwaWorkspace');next.workspace=restoredWorkspace(obj,state.workspace);payloadRaw(next);if(!await message('Восстановить '+next.projects.length+' проектов и заменить текущие сметы, прайс и оформление? '+(hasWorkspace?'Шаблоны и заказчики также будут заменены.':'Текущие шаблоны и заказчики останутся.')+' Сначала сохраните свою резервную копию.',true))return}else{validateSnapshot(obj);if(!await message('Открыть смету из файла вместо текущего черновика? Сохранённые проекты останутся.',true))return;next=clone(state);next.draft={version:4,fields:{...blankSnapshot().fields,...obj.fields},rows:obj.rows};next.activeId=null;next.projectName=''}if(await commit(next,'Данные восстановлены')){applyBrand();resetSearch();go('estimate')}}catch(e){await message('Не удалось открыть файл: '+e.message)}}
+async function changeLogo(raw){try{validateLogo(raw);if(busy||locked){message('Не удалось изменить логотип. Повторите после сохранения.');return false}const next=clone(state);next.brandLogo=raw;if(!await commit(next))return false;applyBrand();renderCompany();return true}catch(e){message(e.message);return false}}
+window.nativeLogo=changeLogo;window.nativeImport=raw=>handleImport(raw);window.nativeResult=(ok,msg)=>{if(!ok)message(msg);else fileStatus(msg)};
+function buildPrint(){const d=snapshot(),f=d.fields,t=calculateEstimate(d.rows,f),b=roomTotals(d.rows),root=$('printDoc');root.replaceChildren();const head=el('div','printHeader');if(state.brandLogo){const img=el('img','logo');img.src=state.brandLogo;img.alt='Логотип';head.append(img)}const h=el('div');h.append(el('div','muted',state.brandSettings.name||'Смета PRO'),el('h1','','Смета на выполнение работ'+(f.estimateNumber?' № '+f.estimateNumber:'')));head.append(h);root.append(head,el('div','printMeta',[['Объект',f.project],['Заказчик',f.customer],['Дата',f.date],['Исполнитель',f.contractor||state.brandSettings.name],['Адрес',f.address],['Контакты',f.contact],['Реквизиты',f.requisites]].filter(x=>x[1]).map(x=>x.join(': ')).join('\n')));const table=el('table'),thead=el('thead'),tr=el('tr');for(const [s,w] of [['№','6%'],['Наименование / помещение','44%'],['Ед.','9%'],['Кол-во','10%'],['Цена','15%'],['Сумма','16%']]){const th=el('th','',s);th.style.width=w;tr.append(th)}thead.append(tr);table.append(thead);const tbody=el('tbody');d.rows.forEach((r,i)=>{const a=el('tr');for(const [j,v] of [i+1,r.name,r.unit,displayQuantity(r.qty),displayUnitPrice(r.price),fmt(line(r))].entries()){const td=el('td','',String(v??''));if(j===1)td.append(el('div','muted',[r.category,r.room,kindLabels[rowKind(r)]].filter(Boolean).join(' · ')));a.append(td)}tbody.append(a)});table.append(tbody);root.append(table);if(b.groups.length){root.append(el('h3','','Итоги по помещениям (до начислений)'));for(const g of b.groups)linePair(root,g.name+' · работы '+fmt(g.work)+' · материалы '+fmt(g.material)+(g.other?' · прочее '+fmt(g.other):''),fmt(g.total),'roomLine')}const totals=el('div','printTotals');for(const [l,v] of [['Работы и материалы',fmt(t.sub)],['Скидка ('+displayRate(f.discount)+'%)','− '+fmt(t.disc)],['Накладные ('+displayRate(f.overhead)+'%)',fmt(t.over)],['Резерв ('+displayRate(f.reserve)+'%)',fmt(t.res)],['НДС / налог ('+displayRate(f.vat)+'%)',fmt(t.tax)],['Итого к оплате',fmt(t.total)]])linePair(totals,l,v,l==='Итого к оплате'?'sumLine printTotal':'sumLine');root.append(totals);if(f.notes)root.append(el('p','printNote',f.notes));root.append(el('p','printNote','Предварительный расчёт. Объём и стоимость подлежат согласованию.'))}
 function isAppleMobile(nav=navigator){return /iPhone|iPad|iPod/i.test(nav.userAgent||'')||(/Mac/i.test(nav.platform||'')&&Number(nav.maxTouchPoints)>1)}
 function useFilesPrint(){return !native&&isAppleMobile()}
 function printEstimate(){
@@ -882,7 +1204,7 @@ function secondaryPdfAction(){if(useFilesPrint())sharePreparedPdf();else downloa
 function openPreview(){$('filesPrintHelp').hidden=true;$('printPdf').textContent=useFilesPrint()?'Печать через Файлы':'Печать';$('downloadPdf').textContent=useFilesPrint()?'Поделиться PDF':'Скачать файл PDF';buildPrint();document.body.classList.add('previewMode');$('previewScreen').hidden=false;window.scrollTo(0,0);preparePdf()}
 function closePreview(){pdfGeneration++;preparedPdf=null;document.body.classList.remove('previewMode');$('previewScreen').hidden=true;go('estimate')}
 window.nativeBack=()=>{if(document.body.classList.contains('previewMode')){closePreview();return true}for(const d of document.querySelectorAll('dialog[open]')){d.close('no');return true}if(currentScreen!=='estimate'){go('estimate');return true}return false};
-async function start(){setBusy(true);initForm();initRowForm();initServiceForm();initWorkspace();initCalculators();$('messageOk').onclick=()=>$('messageDialog').close('yes');$('messageCancel').onclick=()=>$('messageDialog').close('no');try{await load()}finally{setBusy(false)}if(locked){recoveryScreen();return;}applyBrand();renderEstimate();$('previewWarning').hidden=true;for(const b of document.querySelectorAll('[data-screen]'))b.onclick=()=>go(b.dataset.screen);$('messageOk').onclick=()=>$('messageDialog').close('yes');$('messageCancel').onclick=()=>$('messageDialog').close('no');$('newEstimate').onclick=async()=>{if(!await message('Создать новую смету? Текущий черновик будет заменён.',true))return;const s=clone(state);s.draft=blankSnapshot();s.activeId=null;s.projectName='';if(await commit(s)){resetSearch();renderEstimate()}};$('saveProject').onclick=saveProject;$('autoNumber').onclick=()=>{state.draft.fields.estimateNumber=nextNumber();$('estimateNumber').value=state.draft.fields.estimateNumber;saveDraft()};$('addRow').onclick=()=>openRow();$('fromCatalog').onclick=()=>go('catalog');$('rowSearch').oninput=()=>{rowLimit=50;renderRows()};$('typeFilter').onchange=()=>{rowLimit=50;renderRows()};$('projectSearch').oninput=renderProjects;$('catalogSearch').oninput=renderCatalog;$('catalogMode').onchange=async()=>{const s=clone(state);s.catalogMode=$('catalogMode').value;await commit(s);renderCatalog()};$('addService').onclick=()=>openService();$('brandName').oninput=()=>{state.brandSettings.name=$('brandName').value;applyBrand();saveDraft()};$('brandMark').oninput=()=>{state.brandSettings.mark=$('brandMark').value;applyBrand();saveDraft()};$('chooseLogo').onclick=()=>native?native.pickLogo():$('logoFile').click();$('removeLogo').onclick=()=>{state.brandLogo='';saveDraft();applyBrand();renderCompany()};$('logoFile').onchange=async e=>{const f=e.target.files[0];if(!f)return;if(f.size>2*1024*1024||!/^image\/(png|jpeg|webp)$/.test(f.type))return message('Выберите PNG, JPG или WebP до 2 МБ.');const r=new FileReader();r.onload=()=>{if(busy||locked){message('Не удалось добавить логотип. Повторите после сохранения.');return}state.brandLogo=String(r.result);saveDraft();applyBrand();renderCompany()};r.readAsDataURL(f);e.target.value=''};$('backupExport').onclick=()=>exportFile('smeta-pro-backup-'+today()+'.json','application/json',JSON.stringify(toBackup(),null,2));$('backupImport').onclick=()=>pickImport('backup');$('importProject').onclick=()=>pickImport('project');$('exportProject').onclick=()=>exportFile(fileName('json'),'application/json',JSON.stringify(snapshot(),null,2));$('exportCsv').onclick=()=>exportFile(fileName('csv'),'text/csv',csv());$('importFile').onchange=async e=>{const f=e.target.files[0];if(f){if(f.size>20*1024*1024)message('Файл слишком большой.');else await handleImport(await f.text())}e.target.value=''};$('openPreview').onclick=openPreview;$('closePreview').onclick=closePreview;$('savePdf').onclick=savePdfAction;$('downloadPdf').onclick=secondaryPdfAction;$('saveForPrint').onclick=downloadPreparedPdf;$('retryPdf').onclick=preparePdf;$('printPdf').onclick=printEstimate;window.addEventListener('beforeprint',buildPrint)}
+async function start(){setBusy(true);initForm();initRowForm();initServiceForm();initWorkspace();initCalculators();$('messageOk').onclick=()=>$('messageDialog').close('yes');$('messageCancel').onclick=()=>$('messageDialog').close('no');try{await load()}finally{setBusy(false)}if(locked){recoveryScreen();return;}applyBrand();renderEstimate();$('previewWarning').hidden=true;for(const b of document.querySelectorAll('[data-screen]'))b.onclick=()=>go(b.dataset.screen);$('messageOk').onclick=()=>$('messageDialog').close('yes');$('messageCancel').onclick=()=>$('messageDialog').close('no');$('newEstimate').onclick=async()=>{if(!await message('Создать новую смету? Текущий черновик будет заменён.',true))return;const s=clone(state);s.draft=blankSnapshot();s.activeId=null;s.projectName='';if(await commit(s)){resetSearch();renderEstimate()}};$('saveProject').onclick=saveProject;$('autoNumber').onclick=()=>{state.draft.fields.estimateNumber=nextNumber();$('estimateNumber').value=state.draft.fields.estimateNumber;saveDraft()};$('addRow').onclick=()=>openRow();$('fromCatalog').onclick=()=>go('catalog');$('rowSearch').oninput=()=>{rowLimit=50;renderRows()};$('typeFilter').onchange=()=>{rowLimit=50;renderRows()};$('projectSearch').oninput=renderProjects;$('catalogSearch').oninput=renderCatalog;$('catalogMode').onchange=async()=>{const s=clone(state);s.catalogMode=$('catalogMode').value;await commit(s);renderCatalog()};$('addService').onclick=()=>openService();$('brandName').oninput=()=>{state.brandSettings.name=$('brandName').value;applyBrand();saveDraft()};$('brandMark').oninput=()=>{state.brandSettings.mark=$('brandMark').value;applyBrand();saveDraft()};$('chooseLogo').onclick=()=>native?native.pickLogo():$('logoFile').click();$('removeLogo').onclick=()=>changeLogo('');$('logoFile').onchange=async e=>{const f=e.target.files[0];if(!f)return;if(f.size>2*1024*1024||!/^image\/(png|jpeg|webp)$/.test(f.type))return message('Выберите PNG, JPG или WebP до 2 МБ.');const r=new FileReader();r.onload=()=>changeLogo(String(r.result));r.readAsDataURL(f);e.target.value=''};$('backupExport').onclick=exportBackup;$('backupImport').onclick=()=>pickImport('backup');$('importProject').onclick=()=>pickImport('project');$('exportProject').onclick=()=>exportFile(fileName('json'),'application/json',JSON.stringify(snapshot(),null,2));$('exportCsv').onclick=()=>exportFile(fileName('csv'),'text/csv',csv());$('importFile').onchange=async e=>{const f=e.target.files[0];if(f){if(f.size>40*1024*1024)message('Файл слишком большой.');else await handleImport(await f.text())}e.target.value=''};$('openPreview').onclick=openPreview;$('closePreview').onclick=closePreview;$('savePdf').onclick=savePdfAction;$('downloadPdf').onclick=secondaryPdfAction;$('saveForPrint').onclick=downloadPreparedPdf;$('retryPdf').onclick=preparePdf;$('printPdf').onclick=printEstimate;window.addEventListener('beforeprint',buildPrint)}
 start();
 function offlineStatus(text,fail=false){if(!$('offlineStatus'))return;$('offlineStatus').textContent=text;$('previewWarning').hidden=!fail}
 if('serviceWorker' in navigator&&window.isSecureContext){
